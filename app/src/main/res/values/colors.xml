@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Палитра КотоДзен — Тёплая и уютная -->
+    <color name="primary">#C47F5A</color>
+    <color name="primary_dark">#A66438</color>
+    <color name="primary_light">#E8B48A</color>
+    <color name="accent">#F4845F</color>
+    <color name="accent_light">#FFB088</color>
+    <color name="background">#FBF7F4</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F5EDE7</color>
+    <color name="divider">#E8E2DC</color>
+    <color name="text_primary">#2D2420</color>
+    <color name="text_secondary">#7A706A</color>
+    <color name="highlight">#F4A261</color>
+    <color name="success">#6BAF7C</color>
+    <color name="error">#D94F4F</color>
+    <color name="warning">#E8A849</color>
+    <color name="card_shadow">#1A000000</color>
+</resources>

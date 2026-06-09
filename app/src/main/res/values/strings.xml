@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">КотоДзен</string>
+
+    <!-- Навигация -->
+    <string name="nav_home">Главная</string>
+    <string name="nav_schedule">Уход</string>
+    <string name="nav_history">Журнал</string>
+    <string name="nav_profile">Профиль</string>
+
+    <!-- Авторизация -->
+    <string name="login_title">Вход в КотоДзен</string>
+    <string name="register_title">Регистрация</string>
+    <string name="btn_login">Войти</string>
+    <string name="btn_register">Зарегистрироваться</string>
+    <string name="hint_name">Имя</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Пароль</string>
+    <string name="error_email_invalid">Введите корректный email</string>
+    <string name="error_password_short">Пароль минимум 6 символов</string>
+    <string name="error_name_empty">Введите ваше имя</string>
+    <string name="error_email_taken">Этот email уже зарегистрирован</string>
+    <string name="error_login_failed">Неверный email или пароль</string>
+    <string name="link_to_register">Нет аккаунта? Создать</string>
+    <string name="link_to_login">Уже есть аккаунт? Войти</string>
+
+    <!-- Главная -->
+    <string name="welcome_user">Привет, %s! 🐱</string>
+    <string name="welcome_user_placeholder">Привет!</string>
+    <string name="cat_photo_desc">Фото питомца</string>
+    <string name="cat_status_full">Котик сыт и доволен ✨</string>
+    <string name="cat_status_hungry">Котик проголодался 🐾</string>
+    <string name="btn_feed">Покормить 🍖</string>
+    <string name="btn_feed_cooldown">Котик сыт (%s)</string>
+    <string name="home_tasks_summary">Задачи: %1$d из %2$d выполнено</string>
+    <string name="home_no_tasks">Нет активных задач</string>
+    <string name="home_last_feed">Последнее кормление: %s</string>
+    <string name="home_tip_label">Совет дня</string>
+    <string name="feed_snackbar">Мур-мяу! Котик очень доволен ✨</string>
+
+    <!-- Уход / Расписание -->
+    <string name="schedule_title">Задачи по уходу</string>
+    <string name="empty_schedule">Задач пока нет.\nНажмите + чтобы добавить</string>
+    <string name="add_task_title">Новая задача</string>
+    <string name="add_task_hint_name">Название задачи</string>
+    <string name="add_task_hint_desc">Описание (необязательно)</string>
+    <string name="btn_add">Добавить</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="task_completed_msg">Задача выполнена!</string>
+    <string name="task_deleted_msg">Задача удалена</string>
+    <string name="btn_undo">Отменить</string>
+    <string name="schedule_progress">Выполнено %1$d из %2$d</string>
+
+    <!-- Журнал -->
+    <string name="empty_history">Здесь пока пусто.\nВыполните задачу или покормите котика!</string>
+    <string name="history_deleted_msg">Запись удалена</string>
+
+    <!-- Профиль -->
+    <string name="btn_logout">Выйти из аккаунта</string>
+    <string name="logout_title">Выход из аккаунта</string>
+    <string name="logout_message">Вы уверены, что хотите выйти?</string>
+    <string name="logout_confirm">Да</string>
+    <string name="logout_cancel">Отмена</string>
+    <string name="profile_settings_title">Настройки</string>
+    <string name="profile_dark_theme">Тёмная тема</string>
+    <string name="profile_dark_theme_desc">Переключить тёмное оформление</string>
+    <string name="profile_notifications_title">Уведомления</string>
+    <string name="profile_notif_feed">Напоминания о кормлении</string>
+    <string name="profile_notif_feed_desc">Получать уведомления</string>
+    <string name="profile_notif_tasks">Напоминания о задачах</string>
+    <string name="profile_notif_tasks_desc">Получать уведомления о задачах</string>
+    <string name="profile_stats_title">Статистика</string>
+    <string name="profile_stat_tasks_done">Задач выполнено</string>
+    <string name="profile_stat_feedings">Раз покормлено</string>
+    <string name="profile_stat_days">Дней с нами</string>
+
+    <!-- Уведомления -->
+    <string name="notif_title">КотоДзен</string>
+    <string name="notif_text">Пора проверить лоток или поиграть с котом!</string>
+    <string name="notif_channel_name">Напоминания КотоДзен</string>
+</resources>
